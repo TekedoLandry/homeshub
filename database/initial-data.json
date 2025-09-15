@@ -1,0 +1,332 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Admin User",
+      "email": "admin@realestate.com",
+      "password": "admin123",
+      "role": "admin",
+      "createdAt": "2024-01-01T00:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "name": "John Smith",
+      "email": "john.smith@email.com",
+      "password": "password123",
+      "role": "customer",
+      "createdAt": "2024-01-15T10:30:00.000Z"
+    },
+    {
+      "id": 3,
+      "name": "Sarah Johnson",
+      "email": "sarah.johnson@email.com",
+      "password": "password123",
+      "role": "customer",
+      "createdAt": "2024-01-20T14:45:00.000Z"
+    },
+    {
+      "id": 4,
+      "name": "Michael Brown",
+      "email": "michael.brown@email.com",
+      "password": "password123",
+      "role": "property_owner",
+      "createdAt": "2024-01-25T09:15:00.000Z"
+    },
+    {
+      "id": 5,
+      "name": "Emily Davis",
+      "email": "emily.davis@email.com",
+      "password": "password123",
+      "role": "property_owner",
+      "createdAt": "2024-02-01T16:20:00.000Z"
+    },
+    {
+      "id": 6,
+      "name": "David Wilson",
+      "email": "david.wilson@email.com",
+      "password": "password123",
+      "role": "customer",
+      "createdAt": "2024-02-05T11:10:00.000Z"
+    },
+    {
+      "id": 7,
+      "name": "Lisa Anderson",
+      "email": "lisa.anderson@email.com",
+      "password": "password123",
+      "role": "property_owner",
+      "createdAt": "2024-02-10T13:25:00.000Z"
+    },
+    {
+      "id": 8,
+      "name": "Robert Taylor",
+      "email": "robert.taylor@email.com",
+      "password": "password123",
+      "role": "customer",
+      "createdAt": "2024-02-15T08:40:00.000Z"
+    }
+  ],
+  "properties": [
+    {
+      "id": 1,
+      "title": "Modern Downtown Apartment",
+      "location": "Downtown, City Center",
+      "price": "$450,000",
+      "type": "apartment",
+      "features": "2 Beds • 2 Baths • 1,200 sqft",
+      "image": "assets/images/property1.jpg",
+      "badge": "For Sale",
+      "ownerId": null,
+      "status": "approved",
+      "createdAt": "2024-01-01T00:00:00.000Z",
+      "description": "Beautiful modern apartment in the heart of downtown with stunning city views. Features include hardwood floors, granite countertops, and a private balcony.",
+      "amenities": ["Parking", "Gym", "Pool", "Security", "Balcony"],
+      "contact": {
+        "phone": "+1 (555) 123-4567",
+        "email": "downtown@realestate.com"
+      }
+    },
+    {
+      "id": 2,
+      "title": "Luxury Family Villa",
+      "location": "Suburban Heights",
+      "price": "$850,000",
+      "type": "villa",
+      "features": "4 Beds • 3 Baths • 2,500 sqft",
+      "image": "assets/images/property2.jpg",
+      "badge": "For Sale",
+      "ownerId": 4,
+      "status": "approved",
+      "createdAt": "2024-01-15T10:30:00.000Z",
+      "description": "Spacious family villa with premium finishes and large backyard. Perfect for families looking for comfort and luxury.",
+      "amenities": ["Garden", "Garage", "Fireplace", "Kitchen Island", "Walk-in Closet"],
+      "contact": {
+        "phone": "+1 (555) 234-5678",
+        "email": "villa@realestate.com"
+      }
+    },
+    {
+      "id": 3,
+      "title": "Cozy Suburban House",
+      "location": "Green Meadows",
+      "price": "$650,000",
+      "type": "house",
+      "features": "3 Beds • 2 Baths • 1,800 sqft",
+      "image": "assets/images/property3.jpg",
+      "badge": "For Sale",
+      "ownerId": 5,
+      "status": "approved",
+      "createdAt": "2024-01-20T14:45:00.000Z",
+      "description": "Charming suburban house with a warm atmosphere and well-maintained garden. Ideal for small families.",
+      "amenities": ["Garden", "Patio", "Storage", "Central AC", "Fireplace"],
+      "contact": {
+        "phone": "+1 (555) 345-6789",
+        "email": "cozy@realestate.com"
+      }
+    },
+    {
+      "id": 4,
+      "title": "Premium City Apartment",
+      "location": "Riverside District",
+      "price": "$380,000",
+      "type": "apartment",
+      "features": "1 Bed • 1 Bath • 900 sqft",
+      "image": "assets/images/property4.jpg",
+      "badge": "For Sale",
+      "ownerId": null,
+      "status": "approved",
+      "createdAt": "2024-01-25T09:15:00.000Z",
+      "description": "Elegant city apartment with river views and modern amenities. Perfect for young professionals.",
+      "amenities": ["River View", "Gym", "Concierge", "Balcony", "Modern Kitchen"],
+      "contact": {
+        "phone": "+1 (555) 456-7890",
+        "email": "premium@realestate.com"
+      }
+    },
+    {
+      "id": 5,
+      "title": "Spacious Family Home",
+      "location": "Oakwood Estates",
+      "price": "$720,000",
+      "type": "house",
+      "features": "4 Beds • 3 Baths • 2,200 sqft",
+      "image": "assets/images/property5.jpg",
+      "badge": "For Sale",
+      "ownerId": 7,
+      "status": "approved",
+      "createdAt": "2024-02-01T16:20:00.000Z",
+      "description": "Large family home with plenty of space and modern conveniences. Features include a finished basement and large kitchen.",
+      "amenities": ["Basement", "Large Kitchen", "Garden", "Garage", "Fireplace"],
+      "contact": {
+        "phone": "+1 (555) 567-8901",
+        "email": "spacious@realestate.com"
+      }
+    },
+    {
+      "id": 6,
+      "title": "Exclusive Waterfront Villa",
+      "location": "Marina Bay",
+      "price": "$1,200,000",
+      "type": "villa",
+      "features": "5 Beds • 4 Baths • 3,500 sqft",
+      "image": "assets/images/property6.jpg",
+      "badge": "For Sale",
+      "ownerId": null,
+      "status": "approved",
+      "createdAt": "2024-02-05T11:10:00.000Z",
+      "description": "Luxurious waterfront villa with private dock and panoramic views. The ultimate in luxury living.",
+      "amenities": ["Private Dock", "Pool", "Garden", "Wine Cellar", "Home Theater"],
+      "contact": {
+        "phone": "+1 (555) 678-9012",
+        "email": "waterfront@realestate.com"
+      }
+    },
+    {
+      "id": 7,
+      "title": "Modern Townhouse",
+      "location": "Urban District",
+      "price": "$580,000",
+      "type": "house",
+      "features": "3 Beds • 2.5 Baths • 1,600 sqft",
+      "image": "assets/images/property7.jpg",
+      "badge": "Pending Approval",
+      "ownerId": 4,
+      "status": "pending",
+      "createdAt": "2024-02-10T13:25:00.000Z",
+      "description": "Contemporary townhouse with modern design and convenient location. Features include rooftop terrace and smart home technology.",
+      "amenities": ["Rooftop Terrace", "Smart Home", "Garage", "Modern Kitchen", "Balcony"],
+      "contact": {
+        "phone": "+1 (555) 789-0123",
+        "email": "townhouse@realestate.com"
+      }
+    },
+    {
+      "id": 8,
+      "title": "Luxury Penthouse",
+      "location": "Skyline Tower",
+      "price": "$950,000",
+      "type": "apartment",
+      "features": "2 Beds • 2 Baths • 1,800 sqft",
+      "image": "assets/images/property8.jpg",
+      "badge": "Pending Approval",
+      "ownerId": 5,
+      "status": "pending",
+      "createdAt": "2024-02-15T08:40:00.000Z",
+      "description": "Exclusive penthouse with panoramic city views and premium finishes. Includes private elevator and 24/7 concierge service.",
+      "amenities": ["Panoramic Views", "Private Elevator", "Concierge", "Gym", "Pool"],
+      "contact": {
+        "phone": "+1 (555) 890-1234",
+        "email": "penthouse@realestate.com"
+      }
+    },
+    {
+      "id": 9,
+      "title": "Country Estate",
+      "location": "Rural Retreat",
+      "price": "$1,500,000",
+      "type": "villa",
+      "features": "6 Beds • 5 Baths • 4,200 sqft",
+      "image": "assets/images/property9.jpg",
+      "badge": "Pending Approval",
+      "ownerId": 7,
+      "status": "pending",
+      "createdAt": "2024-02-20T15:30:00.000Z",
+      "description": "Magnificent country estate with extensive grounds, stables, and private lake. Perfect for those seeking privacy and luxury.",
+      "amenities": ["Private Lake", "Stables", "Garden", "Tennis Court", "Wine Cellar"],
+      "contact": {
+        "phone": "+1 (555) 901-2345",
+        "email": "estate@realestate.com"
+      }
+    }
+  ],
+  "system_settings": {
+    "site_name": "Real Estate Platform",
+    "contact_email": "info@realestateplatform.com",
+    "contact_phone": "+1 (555) 123-4567",
+    "address": "123 Real Estate Street, City, State 12345",
+    "social_media": {
+      "facebook": "https://facebook.com/realestateplatform",
+      "twitter": "https://twitter.com/realestateplatform",
+      "instagram": "https://instagram.com/realestateplatform",
+      "linkedin": "https://linkedin.com/company/realestateplatform"
+    },
+    "features": {
+      "property_search": true,
+      "user_registration": true,
+      "property_submission": true,
+      "admin_panel": true,
+      "contact_form": true
+    }
+  },
+  "property_types": [
+    {
+      "id": "house",
+      "name": "House",
+      "description": "Single-family homes and townhouses"
+    },
+    {
+      "id": "apartment",
+      "name": "Apartment",
+      "description": "Condominiums and apartment units"
+    },
+    {
+      "id": "villa",
+      "name": "Villa",
+      "description": "Luxury villas and estates"
+    }
+  ],
+  "locations": [
+    {
+      "id": "downtown",
+      "name": "Downtown",
+      "description": "City center and business district"
+    },
+    {
+      "id": "suburban",
+      "name": "Suburban",
+      "description": "Residential suburban areas"
+    },
+    {
+      "id": "riverside",
+      "name": "Riverside",
+      "description": "Properties along the river"
+    },
+    {
+      "id": "marina",
+      "name": "Marina Bay",
+      "description": "Waterfront properties"
+    },
+    {
+      "id": "rural",
+      "name": "Rural",
+      "description": "Country and rural properties"
+    }
+  ],
+  "amenities": [
+    "Parking",
+    "Gym",
+    "Pool",
+    "Security",
+    "Balcony",
+    "Garden",
+    "Garage",
+    "Fireplace",
+    "Kitchen Island",
+    "Walk-in Closet",
+    "Patio",
+    "Storage",
+    "Central AC",
+    "River View",
+    "Concierge",
+    "Modern Kitchen",
+    "Basement",
+    "Private Dock",
+    "Wine Cellar",
+    "Home Theater",
+    "Rooftop Terrace",
+    "Smart Home",
+    "Panoramic Views",
+    "Private Elevator",
+    "Stables",
+    "Tennis Court"
+  ]
+} 
